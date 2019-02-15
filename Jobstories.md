@@ -1,7 +1,7 @@
 # Jobstories
 ![jobstories](https://cdn-images-1.medium.com/max/1600/1*ua_egpJ6K1fCAQ_hY5UHAA.png)
 
-Voor project Tech heb ik de volgende Jobstories geschreven, deze jobstories gaan mij helpen met het maken van de opdracht. 
+Voor project Tech heb ik de volgende Jobstories geschreven, deze jobstories gaan mij helpen met het maken van de opdracht.   
 _When,		Situation_
 _I want to,	Motivtion_
 _So i can, 	Expected Outcome_
