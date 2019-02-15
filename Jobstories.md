@@ -5,30 +5,20 @@ When,		Situation
 I want to,	Motivtion
 So i can, 	Expected Outcome
 
-1. Intresses
-When, i want to go on a date
-I want to, look for a girl with the same intrests
-So i can, expect een good and fun date
+Intresses
+1. When, i want to go on a date, I want to, look for a girl with the same interests, So i can, expect een good and fun date.
 
-2. Foto's
-When, i want to go on a date
-I want to, see when the girl looks like
-So i can, know what i'm up to
+Foto's
+2. When, i want to go on a date, I want to, see when the girl looks like, So i can, know what i'm up to.
 
-3. Eten
-When, 
-I want to,
-So i can,
+Eten
+3. When, I'm going on a date, I want to, know what kind of food my date likes So i can, pick a good restaurant.
 
-4.
-When,
-I want to,
-So i can,
 
-5. 
-When,
-I want to,
-So i can,
+4. When, I want to, So i can, 
+
+
+5. When, I want to, So i can,
 
 6.
 When,
