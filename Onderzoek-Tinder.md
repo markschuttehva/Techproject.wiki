@@ -1,5 +1,5 @@
 # Tinder
-Tinder is een dating-applicatie met als doel mensen bij elkaar te brengen, er zijn al meer dan 20 miljard matches ontstaan en er komen elke dag nog miljoenen nieuwe matches bij. De Tinder community wordt elke dag groter. *
+*Tinder is een dating-applicatie met als doel mensen bij elkaar te brengen, er zijn al meer dan 20 miljard matches ontstaan en er komen elke dag nog miljoenen nieuwe matches bij. De Tinder community wordt elke dag groter.*
 
 ## Veiligheid
 Omdat zoveel mensen gebruik maken van Tinder, komt de veiligheid van de gebruikers op de eerste plaats. Omdat Tinder de veiligheid bovenaan heeft staan heeft de gebruiker zelf de touwtjes in handen hoe je Tinder gebruikt. Er bepaalde veiligheidsmaatregelen die je moet volgen tijdens het daten, zowel online als offline. Iedereen heeft een eigen oordeel over zijn veiligheid.
