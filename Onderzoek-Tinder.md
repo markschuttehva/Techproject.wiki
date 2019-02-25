@@ -1,6 +1,5 @@
 # Tinder
-
-* Tinder is een dating-applicatie met als doel mensen bij elkaar te brengen, er zijn al meer dan 20 miljard matches ontstaan en er komen elke dag nog miljoenen nieuwe matches bij. De Tinder community wordt elke dag groter. *
+Tinder is een dating-applicatie met als doel mensen bij elkaar te brengen, er zijn al meer dan 20 miljard matches ontstaan en er komen elke dag nog miljoenen nieuwe matches bij. De Tinder community wordt elke dag groter. *
 
 ## Veiligheid
 Omdat zoveel mensen gebruik maken van Tinder, komt de veiligheid van de gebruikers op de eerste plaats. Omdat Tinder de veiligheid bovenaan heeft staan heeft de gebruiker zelf de touwtjes in handen hoe je Tinder gebruikt. Er bepaalde veiligheidsmaatregelen die je moet volgen tijdens het daten, zowel online als offline. Iedereen heeft een eigen oordeel over zijn veiligheid.
@@ -15,23 +14,23 @@ Blokkeer en rapporteer verdachte gebruikers. Op elk moment kunnen gebruikers ver
 
 ## Gebruikersvoorwaarden
 Tinder heeft een aantal gebruiksvoorwaarden opgesteld, enkele voorbeelden van schendingen zijn:
-⋅⋅* Jou om geld of schenkingen vragen
-⋅⋅* Foto's vragen
-⋅⋅* Het gebruik van het platform door minderjarigen
-⋅⋅* Beledigende of aanstootgevende berichten verzenden naar andere gebruikers
-⋅⋅* Gebruikers die zich ongepast gedragen nadat ze je hebben ontmoet
-⋅⋅* Frauduleuze registratie of profielen.
-⋅⋅* Spam of aansporing tot verkoop, zoals uitnodigingen om betaalde telefoonnummers te bellen of pogingen om producten of diensten te verkopen.
+* Jou om geld of schenkingen vragen
+* Foto's vragen
+* Het gebruik van het platform door minderjarigen
+* Beledigende of aanstootgevende berichten verzenden naar andere gebruikers
+* Gebruikers die zich ongepast gedragen nadat ze je hebben ontmoet
+* Frauduleuze registratie of profielen.
+* Spam of aansporing tot verkoop, zoals uitnodigingen om betaalde telefoonnummers te bellen of pogingen om producten of diensten te verkopen.
 
 Tinder is niet verantwoordelijk voor wat er gebeurd buiten Tinder (denk hierbij aan afspreken). Wel geven ze enkele tips die wellicht kunnen helpen bij het vinden van een leuke partner:
-⋅⋅* Leer je gesprekspartner kennen
-⋅⋅* Communiceer alleen via het platform en leer de gebruiker eerst kennen via de app of online voordat je hem of haar in het echt ontmoet. 
-⋅⋅* Ontmoet elkaar altijd op een openbare plaats en blijf daar ook
-⋅⋅* Laat je vrienden en familieleden weten wat je van plan bent
-⋅⋅* Laat een vriend of familielid weten wat je van plan bent, waar je heen gaat en wanneer. Neem altijd je telefoon mee en zorg dat hij opgeladen is.
-⋅⋅* Regel je eigen vervoer van en naar de plaats van afspraak
-⋅⋅* Zorg dat je niet afhankelijk bent van een ander en dat je je eigen vervoer kunt regelen, vooral ingeval de afspraak niet verloopt zoals gewenst.
-⋅⋅* Blijf nuchter
+* Leer je gesprekspartner kennen
+* Communiceer alleen via het platform en leer de gebruiker eerst kennen via de app of online voordat je hem of haar in het echt ontmoet. 
+* Ontmoet elkaar altijd op een openbare plaats en blijf daar ook
+* Laat je vrienden en familieleden weten wat je van plan bent
+* Laat een vriend of familielid weten wat je van plan bent, waar je heen gaat en wanneer. Neem altijd je telefoon mee en zorg dat hij opgeladen is.
+* Regel je eigen vervoer van en naar de plaats van afspraak
+* Zorg dat je niet afhankelijk bent van een ander en dat je je eigen vervoer kunt regelen, vooral ingeval de afspraak niet verloopt zoals gewenst.
+* Blijf nuchter
 
 ## Gezondheid
 Bij Tinder is iedereen welkom. Tinder heeft een open community en is een plaats waar gebruikers relaties kunnen aangaan en uitbouwen. De verantwoordelijk ligt wel bij de gebruikers zelf. Tinder waarschuwt veel over het seksueel actief zijn via het medium. Zij raden daarom ook altijd aan om bescherming te gebruiken om risico's te voorkomen.
@@ -45,8 +44,8 @@ Tinder is ontwikkeld door Hatch Labs in 2012 en is een van de eerste swiping app
 ## Functies van Tinder
 Functies van Tinder die ik kan gebruiken voor dit project:
 1. Swipen
- - Goed
- - Fout
+ * Goed
+ * Fout
 2. Inloggen (eventueel via social media)
 3. Chat
 4. Vrienden van Facebook zien je niet maar vrienden van vrienden wel
