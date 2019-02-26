@@ -8,7 +8,7 @@ _I want to,	Motivtion_
 _So i can, 	Expected Outcome_
 
 ## Intresses
-1. When, I want to go on a date, I want to, look for a girl with the same interests, So I can, expect een good and fun date.
+1. When, I want to go on a date, I want to, find someone with the same interests, So I can, expect a good and fun match.
 
 ## Foto's
 2. When, I want to go on a date, I want to, see when the girl looks like, So I can, know what I'm up to.
