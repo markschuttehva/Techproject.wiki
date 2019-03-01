@@ -6,7 +6,7 @@ npm packages die ik nodig heb hiervoor
 - Account aanmaken
 - Interesses toevoegen (aan een account)
 1. Doormiddel van drankjes 
-1.1 Bier
+    1.1 Bier
 1.1.2 Blond
 1.1.3 Tripple
 1.1.4 Double
