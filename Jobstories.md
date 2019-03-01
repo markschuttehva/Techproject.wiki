@@ -43,37 +43,54 @@ _So i can, 	Expected Outcome_
 
 # Jobstory uitwerking
 ## Dating app matches op drank
-## Interesses
-1. When, I want to go on a date, I want to, find someone with the same interests, So I can, expect a good and fun match.
+1. When, I want to go on a date, I want to, know what kind of drinks this person likes, So I can, expect a good and fun match.
 
 npm packages die ik nodig heb hiervoor
 - Account aanmaken
 - Interesses toevoegen (aan een account)
-1. Doormiddel van categorieën
+1. Doormiddel van drankjes 
+1.1 Bier
+1.1.2 Blond
+1.1.3 Tripple
+1.1.4 Double
+1.1.5 Pils
+1.1.5.1 Hertog Jan
+1.1.5.2 Heiniken
+1.1.5.3 Bavaria
+1.1.5.4 Brandt
+1.1.5.5 Jupiler
+1.1.5.6 Amstel
+1.1.5.7 Grolsch
+1.1.6 Fruit bier
+1.1.7 IPA
 
-1. Sport
-1.1 string
+1.2 Wijn
+1.2.1 Rood
+1.2.1.1 Merlot
+1.2.1.2 Cabernet Sauvignon
+1.2.1.3 Grenache (garnacha)
+1.2.1.4 Malbec
+1.2.1.5 Sangiovese
+1.2.1.6 Tempranillo
 
-2. Games
-2.1 nummer
-2.2 string
+1.2.2 Wit
+1.2.2.1 Chardonnay
+1.2.2.2 Grüner Veltliner
+1.2.2.3 Pinot grigio (gris)
+1.2.2.4 Pinot blanc
+1.2.2.5 Sauvignon blanc
+1.2.2.6 Viognier
+1.2.3 Rose
 
-3. Films
-3.1 nummer
-3.2 string
+1.3 Sterk
+1.3.1 Vodka
+1.3.2 Rum
+1.3.3 Gin
+Tequila
+Baileys
 
-4. Series
-4.1 nummer
-4.2 string
-
-5. Eten
-5.1 string
-
-6. Drinken
-6.1 string
-
-7. Hobbies
-7.1 string
+1.4 Overige
+1.4.1 Cocktails
 
 - interesses checker (of de interesses overeenkomen tussen 2 personen)
 1. If (om te kijken of er iets overeenkomt)
