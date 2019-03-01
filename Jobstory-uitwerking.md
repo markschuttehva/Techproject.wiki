@@ -10,16 +10,18 @@ npm packages die ik nodig heb hiervoor
 1.1.2 Blond  
 1.1.3 Tripple  
 1.1.4 Double  
-1.1.5 Pils
-1.1.5.1 Hertog Jan
-1.1.5.2 Heiniken
-1.1.5.3 Bavaria
-1.1.5.4 Brandt
-1.1.5.5 Jupiler
-1.1.5.6 Amstel
-1.1.5.7 Grolsch
-1.1.6 Fruit bier
-1.1.7 IPA
+
+1.1.5 Pils  
+1.1.5.1 Hertog Jan  
+1.1.5.2 Heiniken  
+1.1.5.3 Bavaria  
+1.1.5.4 Brandt  
+1.1.5.5 Jupiler  
+1.1.5.6 Amstel  
+1.1.5.7 Grolsch  
+
+1.1.6 Fruit bier  
+1.1.7 IPA  
 
 1.2 Wijn
 1.2.1 Rood
