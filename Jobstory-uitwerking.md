@@ -7,10 +7,10 @@ npm packages die ik nodig heb hiervoor
 - Interesses toevoegen (aan een account)
 1. Doormiddel van drankjes 
     1.1 Bier
-1.1.2 Blond
-1.1.3 Tripple
-1.1.4 Double
-1.1.5 Pils
+     1.1.2 Blond
+   1.1.3 Tripple
+  1.1.4 Double
+    1.1.5 Pils 1.1.5
 1.1.5.1 Hertog Jan
 1.1.5.2 Heiniken
 1.1.5.3 Bavaria
