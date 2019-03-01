@@ -30,6 +30,7 @@ npm packages die ik nodig heb hiervoor
         1.2.1.5 Sangiovese
         1.2.1.6 Tempranillo
 
+    
     1.2.2 Wit
         1.2.2.1 Chardonnay
         1.2.2.2 Grüner Veltliner
