@@ -5,23 +5,25 @@
 npm packages die ik nodig heb hiervoor
 - Account aanmaken
 - Interesses toevoegen (aan een account)
-1. Doormiddel van drankjes  
-1.1 Bier  
+
+## De drankjes:  
+### 1.1 Bier  
     1.1.2 Blond  
     1.1.3 Tripple  
-    1.1.4 Double  
-    1.1.5 Pils  
+    1.1.4 Double 
+    1.1.5 Pils
         1.1.5.1 Hertog Jan  
         1.1.5.2 Heiniken  
         1.1.5.3 Bavaria  
         1.1.5.4 Brandt  
         1.1.5.5 Jupiler  
         1.1.5.6 Amstel  
-        1.1.5.7 Grolsch    
+        1.1.5.7 Grolsch 
+   
     1.1.6 Fruit bier  
     1.1.7 IPA  
 
-1.2 Wijn
+### 1.2 Wijn
     1.2.1 Rood
         1.2.1.1 Merlot
         1.2.1.2 Cabernet Sauvignon
@@ -30,7 +32,6 @@ npm packages die ik nodig heb hiervoor
         1.2.1.5 Sangiovese
         1.2.1.6 Tempranillo
 
-    
     1.2.2 Wit
         1.2.2.1 Chardonnay
         1.2.2.2 Grüner Veltliner
@@ -38,9 +39,10 @@ npm packages die ik nodig heb hiervoor
         1.2.2.4 Pinot blanc
         1.2.2.5 Sauvignon blanc
         1.2.2.6 Viognier
+
     1.2.3 Rose
 
-1.3 Sterk
+### 1.3 Sterk
     1.3.1 Wodka
     1.3.2 Rum
     1.3.3 Gin
@@ -62,9 +64,10 @@ npm packages die ik nodig heb hiervoor
         1.3.3.5 Raki
         1.3.3.6 Apfelkorn
         1.3.3.7 Limoncello
+
     1.3.8 Whisky
 
-1.4 Overige
+### 1.4 Overige
     1.4.1 Cocktails
         1.4.1.1 Bloody Mary
         1.4.1.2 Long Island Iced Tea
@@ -79,7 +82,6 @@ npm packages die ik nodig heb hiervoor
         1.4.1.11 Negroni
         1.4.1.12 Tequila Sunrise
 
-
 - interesses checker (of de interesses overeenkomen tussen 2 personen)
 1. If (om te kijken of er iets overeenkomt)
-2. For (om te kijken hoe vaak overeenkomt)
+2. For (om te kijken hoe vaak overeenkomt en wat de beste match is voor deze persoon)
