@@ -3,8 +3,15 @@
 1. When, I want to go on a date, I want to, know what kind of drinks this person likes, So I can, expect a good and fun match.
 
 npm packages die ik nodig heb hiervoor
-- Account aanmaken
-- Interesses toevoegen (aan een account)
+-
+
+Account aanmaken
+Drankjes toevoegen (aan een account)
+Interesses checker (of de interesses overeenkomen tussen 2 personen)
+
+Javascript 
+1. If (om te kijken of er iets overeenkomt)
+2. For (om te kijken hoe vaak overeenkomt en wat de beste match is voor deze persoon)
 
 ## De drankjes:  
 ### 1.1 Bier  
@@ -82,6 +89,3 @@ npm packages die ik nodig heb hiervoor
         1.4.1.11 Negroni
         1.4.1.12 Tequila Sunrise
 
-- interesses checker (of de interesses overeenkomen tussen 2 personen)
-1. If (om te kijken of er iets overeenkomt)
-2. For (om te kijken hoe vaak overeenkomt en wat de beste match is voor deze persoon)
