@@ -5,7 +5,6 @@
 npm packages die ik nodig heb hiervoor
 -
 
-Account aanmaken
 Drankjes toevoegen (aan een account)
 Interesses checker (of de interesses overeenkomen tussen 2 personen)
 
