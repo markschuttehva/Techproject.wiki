@@ -1,11 +1,14 @@
 # Jobstories
 ![jobstories](https://cdn-images-1.medium.com/max/1600/1*ua_egpJ6K1fCAQ_hY5UHAA.png)
 
-Voor project Tech heb ik de volgende Jobstories geschreven, deze jobstories gaan mij helpen met het maken van de opdracht.  
+For this project we have to make Jobstories, these Jobstories will help me building a feature for my webapplication.
 
   _When,		Situation_
 _I want to,	Motivtion_
 _So i can, 	Expected Outcome_
+
+## My jobstory
+When, I want to go on a date, I want to, know what kind of beer this person likes, So I can, expect a good and fun match.
 
 ## Interesses
 1. When, I want to go on a date, I want to, find someone with the same interests, So I can, expect a good and fun match.
