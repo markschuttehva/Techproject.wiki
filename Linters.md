@@ -11,4 +11,4 @@ They both will help me avoiding bugs and other problems in my code such as:
 Declaration of a unused variable
 Forget to close my functions
 
-![](https://dab1nmslvvntp.cloudfront.net/wp-content/uploads/2016/09/1473950567eslint-3.png)
+![](https://davidwalsh.name/demo/eslint-images/initial_output.jpg)
