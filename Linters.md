@@ -8,7 +8,7 @@ CSSLint (http://csslint.net/, https://github.com/CSSLint/csslint)
 Those linters are going to help me make my site better.
 They both will help me avoiding bugs and other problems in my code such as:
 
-Declaration of a unused variable
-Forget to close my functions
+- Declaration of a unused variable
+- Forget to close my functions
 
 ![](https://davidwalsh.name/demo/eslint-images/initial_output.jpg)
