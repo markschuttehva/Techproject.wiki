@@ -1,4 +1,4 @@
-## opdracht prompt (cmd)
+## Opdracht prompt (cmd)
 
 * pwd = print de map waarin je zit
 * ls = list (van mappen die erin zitten)
@@ -12,7 +12,7 @@
 
 Bash profile map aanpassen
 
-## git code
+## Git code
 * git status (status map)
 * git init (wordt een gitmap)
 * git add .(alle bestanden toevoegen aan git)
