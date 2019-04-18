@@ -2,15 +2,10 @@
 ## Dating app matches op drank  	:beers:
 1. When, I want to go on a date, I want to, know what kind of beer this person likes, So I can, expect a good and fun match.
 
-npm packages die ik nodig heb hiervoor
--
+## Npm packages needed
+- list of the packages
 
-Drankjes toevoegen (aan een account)
-Interesses checker (of de interesses overeenkomen tussen 2 personen)
 
-Javascript 
-1. If (om te kijken of er iets overeenkomt)
-2. For (om te kijken hoe vaak overeenkomt en wat de beste match is voor deze persoon)
 
 ## De drankjes:  
 ### 1.1 Bier  
