@@ -1,3 +1,4 @@
+![Tinder logo](https://www.underconsideration.com/brandnew/archives/tinder_logo_before_after.jpg)
 # Tinder
 *Tinder is een dating-applicatie met als doel mensen bij elkaar te brengen, er zijn al meer dan 20 miljard matches ontstaan en er komen elke dag nog miljoenen nieuwe matches bij. De Tinder community wordt elke dag groter.*
 
@@ -53,6 +54,11 @@ Functies van Tinder die ik kan gebruiken voor dit project:
 6. Uploaden van Foto's
 7. Matching
 8. Filteren op specifieke dingen
+
+## Images
+![Tinder ux](https://cdn-images-1.medium.com/max/1600/1*nbz00kpwqalrQ93bBrZ-YQ.png)
+![Tinder like](https://upload.wikimedia.org/wikipedia/en/3/3a/Tinder_screenshot.png)
+![Tinder swipe](https://static.wixstatic.com/media/87f75c_e234517bfb774eb7bce70fbfd2f50556.png/v1/fill/w_451,h_398,al_c,usm_0.66_1.00_0.01/87f75c_e234517bfb774eb7bce70fbfd2f50556.png)
 
 ## Link
 https://tinder.com/?lang=nl
