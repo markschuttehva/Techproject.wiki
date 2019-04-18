@@ -13,6 +13,7 @@ They both will help me avoiding bugs and other problems in my code such as:
 
 ![](https://davidwalsh.name/demo/eslint-images/initial_output.jpg)
 
+```
 The rules of my ESLint are:
 module.exports = {
     "env": {
@@ -41,3 +42,4 @@ module.exports = {
         "space-before-blocks": [2, "always"]
     }
 };
+```
