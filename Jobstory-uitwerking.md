@@ -3,8 +3,12 @@
 1. When, I want to go on a date, I want to, know what kind of beer this person likes, So I can, expect a good and fun match.
 
 ## Npm packages needed
-- list of the packages
+- Express
+- Nodemon
+- Pug
 
+### DevDependencies 
+- Eslint
 
 
 ## De drankjes:  
